@@ -26,14 +26,14 @@ Traditional git workflow often involves:
 ### Quick Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/[your-username]/nwt/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/zdql/nwt/main/install.sh | bash
 ```
 
 ### Manual Installation
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/[your-username]/nwt.git
+   git clone https://github.com/zdql/nwt.git
    cd nwt
    ```
 
@@ -170,7 +170,7 @@ Contributions are welcome! Please feel free to submit issues, feature requests, 
 ### Development Setup
 
 ```bash
-git clone https://github.com/[your-username]/nwt.git
+git clone https://github.com/zdql/nwt.git
 cd nwt
 # Make your changes
 # Test thoroughly
@@ -200,6 +200,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - [git-extras](https://github.com/tj/git-extras)
 - [forgit](https://github.com/wfxr/forgit)
 
----
 
-**Made with ❤️ for the developer community**
