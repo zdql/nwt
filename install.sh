@@ -14,12 +14,16 @@ NC='\033[0m' # No Color
 
 # Detect shell and config file
 detect_shell_config() {
-    if [[ -n "$ZSH_VERSION" ]]; then
+    # Check user's default shell from SHELL environment variable
+    if [[ "$SHELL" == *"zsh"* ]]; then
         echo "$HOME/.zshrc"
-    elif [[ -n "$BASH_VERSION" ]]; then
+    elif [[ "$SHELL" == *"bash"* ]]; then
         echo "$HOME/.bashrc"
+    # On macOS, default to zsh (it's been the default since macOS Catalina)
+    elif [[ "$OSTYPE" == "darwin"* ]]; then
+        echo "$HOME/.zshrc"
     else
-        # Fallback detection
+        # Fallback detection based on which config files exist
         if [[ -f "$HOME/.zshrc" ]]; then
             echo "$HOME/.zshrc"
         elif [[ -f "$HOME/.bashrc" ]]; then
